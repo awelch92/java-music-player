@@ -48,7 +48,8 @@ public class Main {
                     System.out.println("Enter playlist name: ");
                     String name = scanner.nextLine();
                     library.createPlaylist(name);
-                    System.out.println("Playlist " + name + "created");
+                    System.out.println("Playlist " + name + " created");
+                    break;
                 
                 case 3: 
                     System.out.println("Enter playlist name: ");
