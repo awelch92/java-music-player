@@ -30,7 +30,7 @@ public class MusicPlayer {
 
     //Next Song
     public void next() {
-        if (currentPlaylist == null) return;
+        if (currentPlaylist == null || currentPlaylist.isEmpty()) return;
 
         currentIndex++;
 

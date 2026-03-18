@@ -20,7 +20,7 @@ public class MusicLibrary {
     }
 
     //Get all songs
-    public ArrayList<Song> getSongs() {
+    public ArrayList<Song> getAllSongs() {
         return songs;
     }
 
@@ -30,8 +30,27 @@ public class MusicLibrary {
     }
 
     //Get playlists
-    public ArrayList<Playlist> getPLaylists() {
+    public ArrayList<Playlist> getPlaylists() {
         return playlists;
+    }
+
+    public Playlist getPlaylistByName(String name) {
+        for (Playlist playlist : playlists) {
+            if (playlist.getName().equalsIgnoreCase(name)) {
+                return playlist;
+            }
+        }
+        return null;
+    }
+
+    public ArrayList<Song> getFavorites() {
+        ArrayList<Song> favorites = new ArrayList<>();
+        for (Song song : songs) {
+            if (song.isFavorite()) {
+                favorites.add(song);
+            }
+        }
+        return favorites;
     }
 
     //Find song by title
