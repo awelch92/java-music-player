@@ -23,9 +23,12 @@
 *.tar.gz
 *.rar
 
-#VSCode
+# IDE files
 .vscode/
-.bin/
+
+#Ignore build/output directory
+/bin/
+/out/
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
